@@ -1,0 +1,37 @@
+# Features
+
+Every Tabdeck feature is **opt-in / configurable** — turn things on or off to taste. This page indexes the optional features and links to a dedicated page for each.
+
+> This list grows over time. Each feature below has its own page with a description, config key, examples, and screenshots.
+
+## Tab bar appearance
+- **[Tab display mode](Feature-Tab-Display)** — show icons, labels, or both (`tab_display`).
+- **[Accent-coloured indicator](Feature-Accent-Indicator)** — indicator adopts the selected tab's accent (`accent_indicator`).
+- **[Extra bar styles](Feature-Bar-Styles)** — `boxed` (bordered chips) and `text` (no indicator) styles.
+- **[Indicator thickness](Feature-Indicator-Size)** — set the underline bar thickness (`indicator_size`).
+- **[Sticky tab bar](Feature-Sticky-Bar)** — keep the bar pinned while content scrolls (`sticky`).
+- **[Tab alignment](Feature-Tab-Alignment)** — start / center / end / justify the tabs (`align`).
+
+## Per-tab content
+- **[Per-tab text/icon colour](Feature-Tab-Color)** — fixed label/icon colour for a tab (`color`).
+- **[Badge display mode](Feature-Badge-Display)** — text or dot badges (`badge_display`).
+- **[Multiple cards per tab](Feature-Multiple-Cards)** — stack several cards in one tab (`cards`).
+- **[Disabled tabs](Feature-Disabled-Tabs)** — show a tab greyed-out and non-selectable (`disabled`).
+- **[Tab subtitles](Feature-Subtitle)** — secondary text under a tab label (`subtitle`).
+
+## Navigation & interaction
+- **[Panel transitions](Feature-Panel-Transition)** — fade or slide when switching tabs (`transition`).
+
+## Dynamic behaviour
+- **[Visibility and/or/not groups](Tab-Visibility#logical-groups-and--or--not)** — nestable logical conditions for tab visibility.
+
+## Editor
+- **[Duplicate tab](Feature-Duplicate-Tab)** — one-click deep copy of a tab in the editor.
+- **[Expand all / Collapse all](Feature-Editor-Expand-Collapse)** — bulk-toggle tab blocks; new tabs auto-expand.
+
+## Theming
+- **[Theming & styles passthrough](Feature-Theming)** — set CSS variables from config (`styles`).
+
+---
+
+See **[Configuration](Configuration)** for the complete option reference.
