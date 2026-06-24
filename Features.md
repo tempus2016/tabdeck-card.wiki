@@ -7,12 +7,12 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 ## Tab bar appearance
 - **[Tab display mode](Feature-Tab-Display)** — show icons, labels, or both (`tab_display`).
 - **[Accent-coloured indicator](Feature-Accent-Indicator)** — indicator adopts the selected tab's accent (`accent_indicator`).
-- **[Extra bar styles](Feature-Bar-Styles)** — `boxed` (bordered chips) and `text` (no indicator) styles.
+- **[Extra bar styles](Feature-Bar-Styles)** — `boxed`, `text`, `rail` styles + `indicator_radius`.
 - **[Indicator thickness](Feature-Indicator-Size)** — set the underline bar thickness (`indicator_size`).
 - **[Sticky tab bar](Feature-Sticky-Bar)** — keep the bar pinned while content scrolls (`sticky`).
 - **[Tab alignment](Feature-Tab-Alignment)** — start / center / end / justify the tabs (`align`).
 - **[Bar background & elevation](Feature-Bar-Surface)** — custom bar colour + shadow (`bar_background`, `elevation`).
-- **[Scroll buttons](Feature-Scroll-Buttons)** — arrows to scroll an overflowing bar (`scroll_buttons`).
+- **[Scroll buttons & overflow menu](Feature-Scroll-Buttons)** — arrows (`scroll_buttons`) or a ⋯ jump-to-tab menu (`overflow_menu`).
 
 ## Per-tab content
 - **[Per-tab text/icon colour](Feature-Tab-Color)** — fixed label/icon colour for a tab (`color`).
@@ -20,14 +20,15 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Hide inactive badges](Feature-Hide-Inactive-Badge)** — hide 0/off badges (`hide_inactive_badge`).
 - **[Per-tab badge colour](Feature-Badge-Color)** — colour a tab's badge (`badge_color`).
 - **[Multiple cards per tab](Feature-Multiple-Cards)** — stack several cards in one tab (`cards`).
+- **[Nested decks](Feature-Nested)** — a tab's card can be another Tabdeck card (sub-tabs).
 - **[Disabled tabs](Feature-Disabled-Tabs)** — show a tab greyed-out and non-selectable (`disabled`).
 - **[Tab subtitles](Feature-Subtitle)** — secondary text under a tab label (`subtitle`).
 - **[Content header](Feature-Header)** — show the active tab's title above the content (`header`); icon-rail recipe.
 
 ## Navigation & interaction
 - **[Panel transitions](Feature-Panel-Transition)** — fade or slide when switching tabs (`transition`).
-- **[Long-press tab action](Feature-Hold-Action)** — run an HA action on long-press (`hold_action`).
-- **[Performance & swipe options](Feature-Performance)** — `unmount_hidden`, `swipe_wrap`.
+- **[Tab & badge actions](Feature-Hold-Action)** — long-press tab (`hold_action`) and clickable badge (`badge_action`).
+- **[Performance & swipe options](Feature-Performance)** — `unmount_hidden`, `swipe_wrap`, `swipe_mouse` (desktop drag).
 
 ## Dynamic behaviour
 - **[Visibility and/or/not groups](Tab-Visibility#logical-groups-and--or--not)** — nestable logical conditions for tab visibility.
@@ -39,6 +40,7 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Duplicate tab](Feature-Duplicate-Tab)** — one-click deep copy of a tab in the editor.
 - **[Expand all / Collapse all](Feature-Editor-Expand-Collapse)** — bulk-toggle tab blocks; new tabs auto-expand.
 - **[Drag-to-reorder & warnings](Editor#reordering-deleting-adding)** — drag tabs to reorder; duplicate-name warnings.
+- **[Live preview](Editor#live-preview)** — the editor previews the bar as you edit.
 
 ## Theming
 - **[Theming & styles passthrough](Feature-Theming)** — set CSS variables from config (`styles`).
