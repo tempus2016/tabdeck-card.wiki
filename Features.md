@@ -6,6 +6,7 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 
 ## Tab bar appearance
 - **[Tab display mode](Feature-Tab-Display)** — show icons, labels, or both (`tab_display`).
+- **[Responsive layouts](Feature-Responsive)** — side-by-side `split` view on wide cards; `tab_display_narrow` on narrow ones.
 - **[Accent-coloured indicator](Feature-Accent-Indicator)** — indicator adopts the selected tab's accent (`accent_indicator`).
 - **[Extra bar styles](Feature-Bar-Styles)** — `boxed`, `text`, `rail` styles + `indicator_radius`.
 - **[Indicator thickness](Feature-Indicator-Size)** — set the underline bar thickness (`indicator_size`).
@@ -15,8 +16,10 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Scroll buttons & overflow menu](Feature-Scroll-Buttons)** — arrows (`scroll_buttons`) or a ⋯ jump-to-tab menu (`overflow_menu`).
 
 ## Per-tab content
+- **[State-driven icons, names & colours](Feature-Templated-Fields)** — `icon`/`name`/`subtitle`/`color`/`accent` as live Jinja templates.
 - **[Per-tab text/icon colour](Feature-Tab-Color)** — fixed label/icon colour for a tab (`color`).
 - **[Badge display mode](Feature-Badge-Display)** — text or dot badges (`badge_display`).
+- **[Numeric badge formatting](Badges#numeric-formatting-badge_format)** — precision, unit and `99+` caps (`badge_format`).
 - **[Hide inactive badges](Feature-Hide-Inactive-Badge)** — hide 0/off badges (`hide_inactive_badge`).
 - **[Per-tab badge colour](Feature-Badge-Color)** — colour a tab's badge (`badge_color`).
 - **[Multiple cards per tab](Feature-Multiple-Cards)** — stack several cards in one tab (`cards`).
@@ -26,25 +29,36 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Content header](Feature-Header)** — show the active tab's title above the content (`header`); icon-rail recipe.
 
 ## Navigation & interaction
+- **[Collapsible deck](Feature-Collapsible)** — tap the active tab to fold the content away (`collapsible`, `start_collapsed`).
+- **[Scroll-spy (anchor mode)](Feature-Scroll-Spy)** — stack every tab as a section; the bar scrolls to and tracks sections (`scroll_spy`).
 - **[Panel transitions](Feature-Panel-Transition)** — fade or slide when switching tabs (`transition`).
+- **[Navigation & action tabs](Feature-Navigation-Tabs)** — a tab that navigates / runs an action instead of opening a panel (`tap_action`).
+- **[Tab-change actions](Feature-Enter-Leave-Actions)** — run an action when a tab opens or closes (`enter_action`, `leave_action`).
 - **[Tab & badge actions](Feature-Hold-Action)** — long-press tab (`hold_action`) and clickable badge (`badge_action`).
+- **[Auto-rotate & idle return](Feature-Kiosk)** — cycle tabs on a timer (`auto_rotate`) or return to the default when idle (`idle_return`).
 - **[Performance & swipe options](Feature-Performance)** — `unmount_hidden`, `swipe_wrap`, `swipe_mouse` (desktop drag).
 
 ## Dynamic behaviour
 - **[Dynamic tabs](Feature-Dynamic-Tabs)** — generate a tab per item from a live Jinja list (`auto_tabs`).
+- **[A tab per area / label](Feature-Dynamic-Tabs#built-in-sources-a-tab-per-area-or-label)** — `auto_tabs: { source: areas }`, no Jinja needed.
 - **[Visibility and/or/not groups](Tab-Visibility#logical-groups-and--or--not)** — nestable logical conditions for tab visibility.
+- **[Alert pulse](Feature-Alert)** — a tab pulses while its conditions are met (`alert`).
 - **[Auto-select a tab](Feature-Auto-Select)** — switch tab when an entity becomes active (`auto_select`).
 - **[Time & user visibility](Tab-Visibility#time)** — show tabs by time-of-day/weekday or HA user.
 - **[Conditional default tab](Feature-Conditional-Default)** — pick the starting tab by state (`default_if`).
 
 ## Editor
+- **[Copy & import tabs](Editor#copy--import-tabs)** — copy a tab to the clipboard and import tabs into another deck.
 - **[Duplicate tab](Feature-Duplicate-Tab)** — one-click deep copy of a tab in the editor.
 - **[Expand all / Collapse all](Feature-Editor-Expand-Collapse)** — bulk-toggle tab blocks; new tabs auto-expand.
 - **[Drag-to-reorder & warnings](Editor#reordering-deleting-adding)** — drag tabs to reorder; duplicate-name warnings.
+- **[Condition builders](Editor#condition-builders)** — edit Visibility / Alert / Default-when conditions with HA's native builder.
 - **[Live preview](Editor#live-preview)** — the editor previews the bar as you edit.
 
 ## Theming
+- **[Style presets](Feature-Presets)** — one-line looks: `ios`, `material`, `glass`, `minimal`, `rail` (`preset`).
 - **[Theming & styles passthrough](Feature-Theming)** — set CSS variables from config (`styles`).
+- **[Per-tab styles](Feature-Theming#per-tab-styles)** — `styles` on a tab, applied while it's active.
 
 ---
 
