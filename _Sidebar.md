@@ -5,6 +5,8 @@
 - [Getting Started](Getting-Started)
 - [Configuration](Configuration)
 - [The Visual Editor](Editor)
+- [Showcase](Showcase)
+- [Live demo](https://tempus2016.github.io/tabdeck-card/)
 
 **Concepts**
 - [Tab Visibility](Tab-Visibility)
@@ -38,3 +40,13 @@
 - [Panel transitions](Feature-Panel-Transition)
 - [Duplicate tab](Feature-Duplicate-Tab)
 - [Expand/Collapse all](Feature-Editor-Expand-Collapse)
+- [Edit mode helpers](Feature-Edit-Mode)
+- [Why is this tab hidden?](Feature-Condition-Check)
+- [Starter templates](Feature-Starter-Templates)
+- [Convert from another card](Feature-Convert)
+- [Languages](Feature-Languages)
+- [Dock & floating action tabs](Feature-Dock)
+- [Dots & content arrows](Feature-Dots-Arrows)
+- [Grouped tabs](Feature-Grouped-Tabs)
+- [Search & shortcuts](Feature-Search-Hotkeys)
+- [Arrange tabs](Feature-Customize)

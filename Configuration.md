@@ -12,8 +12,8 @@ All options live on the top-level card config (`type: custom:tabdeck-card`) exce
 | `preset` | `default` \| `ios` \| `material` \| `glass` \| `minimal` \| `rail` | — | A bundle of styling options; explicit keys override it. See [Style presets](Feature-Presets). |
 | `position` | `top` \| `bottom` \| `left` \| `right` | `top` | Where the tab bar sits relative to the content. |
 | `style` | `underline` \| `pill` \| `segmented` \| `boxed` \| `text` | `underline` | Visual style of the tab bar. See [Extra bar styles](Feature-Bar-Styles). |
-| `tab_display` | `both` \| `icon` \| `label` | `both` | Show icons, labels, or both. See [Tab display mode](Feature-Tab-Display). |
-| `tab_display_narrow` / `narrow_width` | `both` \| `icon` \| `label` / px | — / `450` | Display mode when the card is narrower than `narrow_width`. See [Responsive layouts](Feature-Responsive). |
+| `tab_display` | `both` \| `icon` \| `label` \| `active` \| `dots` | `both` | Show icons, labels, both — or icons with only the selected tab expanded. See [Tab display mode](Feature-Tab-Display). |
+| `tab_display_narrow` / `narrow_width` | `both` \| `icon` \| `label` \| `active` \| `dots` / px | — / `450` | Display mode when the card is narrower than `narrow_width`. See [Responsive layouts](Feature-Responsive). |
 | `split` | number \| `{min_width, columns}` | — | At or above this card width, show all tabs side by side (no bar). See [Responsive layouts](Feature-Responsive). |
 | `align` | `start` \| `center` \| `end` \| `justify` | `start` | How tabs are distributed along the bar. See [Tab alignment](Feature-Tab-Alignment). |
 | `badge_display` | `text` \| `dot` | `text` | Render badges as text or a dot. See [Badge display mode](Feature-Badge-Display). |
@@ -37,6 +37,15 @@ All options live on the top-level card config (`type: custom:tabdeck-card`) exce
 | `swipe` | boolean | `false` | Allow left/right swipe gestures to change tabs (mobile). |
 | `auto_rotate` | number \| `{interval, resume_after}` | — | Cycle tabs every N seconds; pauses after interaction. See [Auto-rotate & idle return](Feature-Kiosk). |
 | `idle_return` | number (seconds) | — | Return to the default tab after inactivity. See [Auto-rotate & idle return](Feature-Kiosk). |
+| `edit_mode_reveal` | boolean | `true` | Show hidden tabs (faded) and pause rotation while editing the dashboard. See [Edit mode helpers](Feature-Edit-Mode). |
+| `dock` | boolean | `false` | Pin the bar to the bottom of the screen as phone-style navigation. See [Dock](Feature-Dock). |
+| `content_arrows` | boolean | `false` | ‹ › buttons beside the content to step between tabs. See [Dots & arrows](Feature-Dots-Arrows). |
+| `hide_bar` | boolean | `false` | Render only the content, no tab bar. See [Grouped tabs](Feature-Grouped-Tabs#related-hide_bar-and-the-public-api). |
+| `search` | boolean | `false` | 🔍 quick-switch filter over the tabs. See [Search & shortcuts](Feature-Search-Hotkeys). |
+| `hotkeys` | boolean | `false` | Keyboard shortcuts: 1–9, [ ], /. See [Search & shortcuts](Feature-Search-Hotkeys#keyboard-shortcuts). |
+| `history` | boolean | `false` | Back button returns to the previous tab. See [Back button](Navigation-and-Persistence#back-button-history). |
+| `customize` | boolean | `false` | Each person can reorder/hide tabs, saved per browser. See [Arrange tabs](Feature-Customize). |
+| `rail_expand` | boolean | `false` | Left/right bars: icons until hovered or focused, then labels, over the content. See [Expanding side rail](Feature-Bar-Styles#expanding-side-rail-rail_expand). |
 | `styles` | map | — | CSS variables/properties applied to the card. See [Theming](Feature-Theming). |
 
 > **Legacy:** `options.defaultTabIndex` is still accepted as a fallback for `default_tab`.
@@ -57,6 +66,8 @@ Each item in `tabs`:
 | `badge` | string | — | An entity id (shows its state) or a Jinja template. See [Badges](Badges). |
 | `badge_format` | `{precision, unit, max}` | — | Numeric badge formatting (overrides the top-level default). See [Badges](Badges#numeric-formatting-badge_format). |
 | `disabled` | boolean | `false` | Show the tab greyed-out and non-selectable. See [Disabled tabs](Feature-Disabled-Tabs). |
+| `fab` | boolean | `false` | Render the tab as a raised round action button. See [Floating action tabs](Feature-Dock#floating-action-tabs). |
+| `children` / `children_display` / `children_options` | list / string / object | — / `row` / — | Sub-tabs as a second row or a ▾ menu. See [Grouped tabs](Feature-Grouped-Tabs). |
 | `card_size` | number | — | `getCardSize()` hint (rows) for this tab, so masonry sizing is stable across tab switches. |
 | `tap_action` | action | — | Tap runs this action *instead of* opening the tab (navigation tabs; no `card` needed). See [Navigation & action tabs](Feature-Navigation-Tabs). |
 | `enter_action` / `leave_action` | action | — | HA action when the tab becomes / stops being active. See [Tab-change actions](Feature-Enter-Leave-Actions). |

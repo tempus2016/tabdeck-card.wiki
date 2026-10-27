@@ -5,7 +5,10 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 > This list grows over time. Each feature below has its own page with a description, config key, examples, and screenshots.
 
 ## Tab bar appearance
-- **[Tab display mode](Feature-Tab-Display)** — show icons, labels, or both (`tab_display`).
+- **[Expanding side rail](Feature-Bar-Styles#expanding-side-rail-rail_expand)** — icons-only side bar that shows labels on hover/focus, over the content (`rail_expand`).
+- **[Pagination dots & content arrows](Feature-Dots-Arrows)** — `tab_display: dots`; ‹ › arrows beside the content (`content_arrows`).
+- **[Dock & floating action tabs](Feature-Dock)** — phone-style bottom navigation pinned to the screen (`dock`); raised round action buttons (`fab`).
+- **[Tab display mode](Feature-Tab-Display)** — show icons, labels, both, or icons with the selected tab expanded (`tab_display`).
 - **[Responsive layouts](Feature-Responsive)** — side-by-side `split` view on wide cards; `tab_display_narrow` on narrow ones.
 - **[Accent-coloured indicator](Feature-Accent-Indicator)** — indicator adopts the selected tab's accent (`accent_indicator`).
 - **[Extra bar styles](Feature-Bar-Styles)** — `boxed`, `text`, `rail` styles + `indicator_radius`.
@@ -29,6 +32,10 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Content header](Feature-Header)** — show the active tab's title above the content (`header`); icon-rail recipe.
 
 ## Navigation & interaction
+- **[Arrange tabs](Feature-Customize)** — each person reorders and hides tabs for themselves, saved per browser (`customize`).
+- **[Back button](Navigation-and-Persistence#back-button-history)** — tab switches become history entries; Back returns to the previous tab (`history`).
+- **[Search & keyboard shortcuts](Feature-Search-Hotkeys)** — 🔍 quick-switch filter (`search`); 1–9, [ ], / shortcuts (`hotkeys`).
+- **[Grouped tabs](Feature-Grouped-Tabs)** — `children:` as a second-level row or a ▾ dropdown menu (`children_display`); `hide_bar`; `selectTab()` API and `tabdeck-tab-changed` event.
 - **[Collapsible deck](Feature-Collapsible)** — tap the active tab to fold the content away (`collapsible`, `start_collapsed`).
 - **[Scroll-spy (anchor mode)](Feature-Scroll-Spy)** — stack every tab as a section; the bar scrolls to and tracks sections (`scroll_spy`).
 - **[Panel transitions](Feature-Panel-Transition)** — fade or slide when switching tabs (`transition`).
@@ -48,6 +55,11 @@ Every Tabdeck feature is **opt-in / configurable** — turn things on or off to 
 - **[Conditional default tab](Feature-Conditional-Default)** — pick the starting tab by state (`default_if`).
 
 ## Editor
+- **[Languages](Feature-Languages)** — editor and card text in English, German, Spanish, French, Italian, Dutch, Polish and Portuguese, following your HA language.
+- **[Convert from another card](Feature-Convert)** — paste a tabbed-card, swipe-card, state-switch, stack, Bubble pop-ups, sections view or dashboard and get tabs.
+- **[Starter templates](Feature-Starter-Templates)** — one-click Rooms / Lights / Security / Media / Climate / Energy / Family decks built from your entities.
+- **[Why is this tab hidden?](Feature-Condition-Check)** — live ✅/❌ check of every visibility / alert / default condition, with current values.
+- **[Edit mode helpers](Feature-Edit-Mode)** — hidden tabs appear faded while editing the dashboard; rotation pauses (`edit_mode_reveal`).
 - **[Copy & import tabs](Editor#copy--import-tabs)** — copy a tab to the clipboard and import tabs into another deck.
 - **[Duplicate tab](Feature-Duplicate-Tab)** — one-click deep copy of a tab in the editor.
 - **[Expand all / Collapse all](Feature-Editor-Expand-Collapse)** — bulk-toggle tab blocks; new tabs auto-expand.
